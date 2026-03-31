@@ -1,0 +1,194 @@
+/* ── Screen Reader Floating Toolbar ── */
+/* All styles use !important to prevent page CSS from interfering */
+
+#sr-toolbar {
+  all: initial !important;
+  position: absolute !important;
+  z-index: 2147483647 !important;
+  display: flex !important;
+  align-items: center !important;
+  gap: 6px !important;
+  padding: 6px 12px !important;
+  border-radius: 40px !important;
+  background: rgba(20, 20, 30, 0.92) !important;
+  backdrop-filter: blur(12px) !important;
+  -webkit-backdrop-filter: blur(12px) !important;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3), 0 0 0 1px rgba(255, 255, 255, 0.08) !important;
+  opacity: 0 !important;
+  transform: translateY(8px) scale(0.95) !important;
+  transition: opacity 0.2s ease, transform 0.2s ease !important;
+  pointer-events: none !important;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif !important;
+  user-select: none !important;
+  box-sizing: border-box !important;
+  line-height: 1.4 !important;
+  direction: ltr !important;
+  text-align: left !important;
+}
+
+#sr-toolbar.sr-visible {
+  opacity: 1 !important;
+  transform: translateY(0) scale(1) !important;
+  pointer-events: auto !important;
+}
+
+#sr-toolbar button {
+  all: initial !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 32px !important;
+  height: 32px !important;
+  border: none !important;
+  border-radius: 50% !important;
+  background: transparent !important;
+  color: #e0e0e0 !important;
+  cursor: pointer !important;
+  transition: background 0.15s ease, color 0.15s ease, transform 0.1s ease !important;
+  padding: 0 !important;
+  outline: none !important;
+  box-sizing: border-box !important;
+  font-family: inherit !important;
+  line-height: 1 !important;
+  margin: 0 !important;
+  flex-shrink: 0 !important;
+}
+
+#sr-toolbar button:hover {
+  background: rgba(255, 255, 255, 0.12) !important;
+  color: #fff !important;
+}
+
+#sr-toolbar button:active {
+  transform: scale(0.9) !important;
+}
+
+#sr-toolbar button svg {
+  width: 18px !important;
+  height: 18px !important;
+  fill: currentColor !important;
+  display: block !important;
+}
+
+#sr-toolbar button.sr-primary {
+  background: linear-gradient(135deg, #6C63FF, #4ECDC4) !important;
+  color: #fff !important;
+  width: 36px !important;
+  height: 36px !important;
+}
+
+#sr-toolbar button.sr-primary:hover {
+  background: linear-gradient(135deg, #7B73FF, #5FD8D0) !important;
+  box-shadow: 0 0 12px rgba(108, 99, 255, 0.4) !important;
+}
+
+/* ── Auto-scroll toggle active state ── */
+
+#sr-toolbar button.sr-active-toggle {
+  background: rgba(78, 205, 196, 0.2) !important;
+  color: #4ECDC4 !important;
+}
+
+#sr-toolbar button.sr-active-toggle:hover {
+  background: rgba(78, 205, 196, 0.3) !important;
+  color: #5FD8D0 !important;
+}
+
+#sr-toolbar .sr-divider {
+  width: 1px !important;
+  height: 20px !important;
+  background: rgba(255, 255, 255, 0.15) !important;
+  flex-shrink: 0 !important;
+  border: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+#sr-toolbar .sr-speed {
+  all: initial !important;
+  font-size: 11px !important;
+  color: #aaa !important;
+  min-width: 32px !important;
+  text-align: center !important;
+  cursor: pointer !important;
+  padding: 4px 6px !important;
+  border-radius: 12px !important;
+  transition: background 0.15s ease, color 0.15s ease !important;
+  line-height: 1 !important;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif !important;
+  display: inline-block !important;
+  box-sizing: border-box !important;
+}
+
+#sr-toolbar .sr-speed:hover {
+  background: rgba(255, 255, 255, 0.1) !important;
+  color: #fff !important;
+}
+
+/* ── Reading Time Display ── */
+
+#sr-toolbar .sr-time {
+  all: initial !important;
+  font-size: 11px !important;
+  color: #4ECDC4 !important;
+  min-width: 36px !important;
+  text-align: center !important;
+  padding: 4px 6px !important;
+  border-radius: 12px !important;
+  line-height: 1 !important;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif !important;
+  display: inline-block !important;
+  box-sizing: border-box !important;
+  white-space: nowrap !important;
+  letter-spacing: 0.3px !important;
+  font-variant-numeric: tabular-nums !important;
+}
+
+/* ── Word Highlight Overlay ── */
+
+.sr-word-overlay {
+  position: fixed !important;
+  background: rgba(108, 99, 255, 0.3) !important;
+  border-radius: 3px !important;
+  box-shadow: 0 0 0 2px rgba(108, 99, 255, 0.18) !important;
+  pointer-events: none !important;
+  z-index: 2147483646 !important;
+  transition: all 0.08s ease !important;
+}
+
+/* ── Sentence Highlight Overlay ── */
+
+.sr-sentence-overlay {
+  position: fixed !important;
+  background: rgba(78, 205, 196, 0.10) !important;
+  border-radius: 4px !important;
+  border-left: 3px solid rgba(78, 205, 196, 0.4) !important;
+  pointer-events: none !important;
+  z-index: 2147483645 !important;
+  transition: all 0.15s ease !important;
+}
+
+/* ── Progress bar inside toolbar ── */
+
+#sr-progress-wrap {
+  width: 60px !important;
+  height: 4px !important;
+  background: rgba(255, 255, 255, 0.1) !important;
+  border-radius: 2px !important;
+  overflow: hidden !important;
+  flex-shrink: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: none !important;
+}
+
+#sr-progress-bar {
+  height: 100% !important;
+  width: 0% !important;
+  background: linear-gradient(90deg, #6C63FF, #4ECDC4) !important;
+  border-radius: 2px !important;
+  transition: width 0.3s ease !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: none !important;
+}

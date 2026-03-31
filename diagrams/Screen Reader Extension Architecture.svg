@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="20 20 1069.2 870" width="1024" height="833.2">
+<defs>
+  <marker id="ah" markerWidth="6" markerHeight="5" refX="6" refY="2.5" orient="auto-start-reverse"><polygon points="0 0, 6 2.5, 0 5" fill="#94a3b8" /></marker>
+  <filter id="ds" x="-2%" y="-2%" width="104%" height="104%"><feDropShadow dx="0" dy="1" stdDeviation="1.5" flood-opacity="0.06" /></filter>
+</defs>
+<rect x="20" y="20" width="1069.2" height="870" fill="#fafafa" />
+<rect x="44" y="216" width="704.4" height="294" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.75" stroke-dasharray="4 3" />
+<text x="50" y="228" font-family="Inter, -apple-system, Arial, sans-serif" font-size="8" font-weight="600" fill="#94a3b8" letter-spacing="0.5">EXTENSION LAYER</text>
+<rect x="397.9" y="216" width="654.5" height="650" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.75" stroke-dasharray="4 3" />
+<text x="403.9" y="228" font-family="Inter, -apple-system, Arial, sans-serif" font-size="8" font-weight="600" fill="#94a3b8" letter-spacing="0.5">CONTENT LAYER (INJECTED INTO PAGE)</text>
+<rect x="766.4" y="38" width="298.8" height="460" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.75" stroke-dasharray="4 3" />
+<text x="772.4" y="50" font-family="Inter, -apple-system, Arial, sans-serif" font-size="8" font-weight="600" fill="#94a3b8" letter-spacing="0.5">BROWSER APIS</text>
+<path d="M 721 138 L 721 178 L 248 178 L 248 238" fill="none" stroke="#94a3b8" stroke-width="1.2" marker-end="url(#ah)" /><rect x="448.3" y="169" width="72.5" height="18" rx="4" fill="white" fill-opacity="0.95" /><text x="484.5" y="181.5" text-anchor="middle" font-family="Inter, -apple-system, Arial, sans-serif" font-size="9" fill="#64748b">opens popup</text>
+<path d="M 771 138 L 771 356 L 830.9 356 L 830.9 422" fill="none" stroke="#94a3b8" stroke-width="1.2" marker-end="url(#ah)" /><rect x="762" y="347" width="78" height="18" rx="4" fill="white" fill-opacity="0.95" /><text x="801" y="359.5" text-anchor="middle" font-family="Inter, -apple-system, Arial, sans-serif" font-size="9" fill="#64748b">selects text</text>
+<path d="M 746 138 L 746 188 L 592.4 188 L 592.4 238" fill="none" stroke="#94a3b8" stroke-width="1.2" marker-end="url(#ah)" /><rect x="619.2" y="179" width="100" height="18" rx="4" fill="white" fill-opacity="0.95" /><text x="669.2" y="191.5" text-anchor="middle" font-family="Inter, -apple-system, Arial, sans-serif" font-size="9" fill="#64748b">presses shortcut</text>
+<path d="M 248 316 L 248 416" fill="none" stroke="#94a3b8" stroke-width="1.2" marker-end="url(#ah)" /><rect x="203.5" y="357" width="89" height="18" rx="4" fill="white" fill-opacity="0.95" /><text x="248" y="369.5" text-anchor="middle" font-family="Inter, -apple-system, Arial, sans-serif" font-size="9" fill="#64748b">saves settings</text>
+<path d="M 248 494 L 248 534 L 520 534 L 520 594" fill="none" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="6 4" marker-end="url(#ah)" /><rect x="339.5" y="525" width="89" height="18" rx="4" fill="white" fill-opacity="0.95" /><text x="384" y="537.5" text-anchor="middle" font-family="Inter, -apple-system, Arial, sans-serif" font-size="9" fill="#64748b">syncs settings</text>
+<path d="M 592.4 316 L 592.4 416" fill="none" stroke="#94a3b8" stroke-width="1.2" marker-end="url(#ah)" /><rect x="545.2" y="357" width="94.5" height="18" rx="4" fill="white" fill-opacity="0.95" /><text x="592.4" y="369.5" text-anchor="middle" font-family="Inter, -apple-system, Arial, sans-serif" font-size="9" fill="#64748b">chrome.commands</text>
+<path d="M 592.4 494 L 592.4 594" fill="none" stroke="#94a3b8" stroke-width="1.2" marker-end="url(#ah)" /><rect x="556.2" y="535" width="72.5" height="18" rx="4" fill="white" fill-opacity="0.95" /><text x="592.4" y="547.5" text-anchor="middle" font-family="Inter, -apple-system, Arial, sans-serif" font-size="9" fill="#64748b">sendMessage</text>
+<path d="M 520 672 L 520 772" fill="none" stroke="#94a3b8" stroke-width="1.2" marker-end="url(#ah)" /><rect x="494.8" y="713" width="50.5" height="18" rx="4" fill="white" fill-opacity="0.95" /><text x="520" y="725.5" text-anchor="middle" font-family="Inter, -apple-system, Arial, sans-serif" font-size="9" fill="#64748b">creates</text>
+<path d="M 664.8 672 L 664.8 712 L 926.5 712 L 926.5 772" fill="none" stroke="#94a3b8" stroke-width="1.2" marker-end="url(#ah)" /><rect x="759.5" y="703" width="72.5" height="18" rx="4" fill="white" fill-opacity="0.95" /><text x="795.7" y="715.5" text-anchor="middle" font-family="Inter, -apple-system, Arial, sans-serif" font-size="9" fill="#64748b">splits text</text>
+<path d="M 981.5 772 L 981.5 138" fill="none" stroke="#94a3b8" stroke-width="1.2" marker-end="url(#ah)" /><rect x="948" y="446" width="67" height="18" rx="4" fill="white" fill-opacity="0.95" /><text x="981.5" y="458.5" text-anchor="middle" font-family="Inter, -apple-system, Arial, sans-serif" font-size="9" fill="#64748b">utterances</text>
+<path d="M 913.7 138 L 913.7 178 L 879.5 178 L 879.5 238" fill="none" stroke="#94a3b8" stroke-width="1.2" marker-end="url(#ah)" /><rect x="843.9" y="169" width="105.5" height="18" rx="4" fill="white" fill-opacity="0.95" /><text x="896.6" y="181.5" text-anchor="middle" font-family="Inter, -apple-system, Arial, sans-serif" font-size="9" fill="#64748b">onboundary events</text>
+<path d="M 879.5 316 L 879.5 422" fill="none" stroke="#94a3b8" stroke-width="1.2" marker-end="url(#ah)" /><rect x="821.3" y="360" width="116.5" height="18" rx="4" fill="white" fill-opacity="0.95" /><text x="879.5" y="372.5" text-anchor="middle" font-family="Inter, -apple-system, Arial, sans-serif" font-size="9" fill="#64748b">overlays highlights</text>
+<path d="M 626.1 772 L 626.1 712 L 592.4 712 L 592.4 672" fill="none" stroke="#94a3b8" stroke-width="1.2" marker-end="url(#ah)" /><rect x="567.6" y="703" width="83.5" height="18" rx="4" fill="white" fill-opacity="0.95" /><text x="609.3" y="715.5" text-anchor="middle" font-family="Inter, -apple-system, Arial, sans-serif" font-size="9" fill="#64748b">user controls</text>
+<path d="M 855.2 482 L 855.2 534 L 664.8 534 L 664.8 594" fill="none" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="6 4" marker-end="url(#ah)" /><rect x="701.8" y="525" width="116.5" height="18" rx="4" fill="white" fill-opacity="0.95" /><text x="760" y="537.5" text-anchor="middle" font-family="Inter, -apple-system, Arial, sans-serif" font-size="9" fill="#64748b">mouseup / selection</text>
+<g filter="url(#ds)">
+<ellipse cx="746" cy="108" rx="50" ry="30" fill="#d0bfff" stroke="#7048e8" stroke-width="2" />
+</g>
+<text x="746" y="112.6" text-anchor="middle" dominant-baseline="middle" font-family="Inter, -apple-system, Arial, sans-serif" font-size="13" font-weight="500" fill="#1e293b"><tspan x="746" dy="0">User</tspan></text>
+<g filter="url(#ds)">
+<rect x="60" y="238" width="376" height="78" rx="8" ry="8" fill="#a5d8ff" stroke="#1971c2" stroke-width="2" />
+</g>
+<text x="248" y="273.4" text-anchor="middle" dominant-baseline="middle" font-family="Inter, -apple-system, Arial, sans-serif" font-size="13" font-weight="500" fill="#1e293b"><tspan x="248" dy="0">Popup UI</tspan><tspan x="248" dy="16.3">(popup.html / popup.js / popup.css)</tspan></text>
+<g filter="url(#ds)">
+<rect x="452.4" y="416" width="280" height="78" rx="8" ry="8" fill="#ffd8a8" stroke="#e8590c" stroke-width="2" />
+</g>
+<text x="592.4" y="451.4" text-anchor="middle" dominant-baseline="middle" font-family="Inter, -apple-system, Arial, sans-serif" font-size="13" font-weight="500" fill="#1e293b"><tspan x="592.4" dy="0">Background Service Worker</tspan><tspan x="592.4" dy="16.3">(background.js)</tspan></text>
+<g filter="url(#ds)">
+<rect x="447.6" y="594" width="289.6" height="78" rx="8" ry="8" fill="#b2f2bb" stroke="#2f9e44" stroke-width="2" />
+</g>
+<text x="592.4" y="629.4" text-anchor="middle" dominant-baseline="middle" font-family="Inter, -apple-system, Arial, sans-serif" font-size="13" font-weight="500" fill="#1e293b"><tspan x="592.4" dy="0">Content Script</tspan><tspan x="592.4" dy="16.3">(content.js / content.css)</tspan></text>
+<g filter="url(#ds)">
+<rect x="127.20000000000005" y="426" width="241.6" height="58" fill="#ffec99" stroke="none" />
+<line x1="127.20000000000005" y1="426" x2="127.20000000000005" y2="484" stroke="#f08c00" stroke-width="2" />
+<line x1="368.80000000000007" y1="426" x2="368.80000000000007" y2="484" stroke="#f08c00" stroke-width="2" />
+<ellipse cx="248.00000000000006" cy="426" rx="120.8" ry="10" fill="#ffec99" stroke="#f08c00" stroke-width="2" />
+<ellipse cx="248.00000000000006" cy="484" rx="120.8" ry="10" fill="#ffec99" stroke="#f08c00" stroke-width="2" />
+<rect x="128.20000000000005" y="426" width="239.6" height="58" fill="#ffec99" stroke="none" />
+</g>
+<text x="248" y="451.4" text-anchor="middle" dominant-baseline="middle" font-family="Inter, -apple-system, Arial, sans-serif" font-size="13" font-weight="500" fill="#1e293b"><tspan x="248" dy="0">Chrome Storage API</tspan><tspan x="248" dy="16.3">(chrome.storage.sync)</tspan></text>
+<g filter="url(#ds)">
+<polygon points="864,60 1031.2,60 1049.2,99 1031.2,138 864,138 846,99" fill="#ffc9c9" stroke="#e03131" stroke-width="2" />
+</g>
+<text x="947.6" y="95.4" text-anchor="middle" dominant-baseline="middle" font-family="Inter, -apple-system, Arial, sans-serif" font-size="13" font-weight="500" fill="#1e293b"><tspan x="947.6" dy="0">Web Speech API</tspan><tspan x="947.6" dy="16.3">(SpeechSynthesis)</tspan></text>
+<g filter="url(#ds)">
+<rect x="413.8666666666667" y="772" width="318.4" height="78" rx="8" ry="8" fill="#a5d8ff" stroke="#1971c2" stroke-width="2" />
+</g>
+<text x="573.1" y="807.4" text-anchor="middle" dominant-baseline="middle" font-family="Inter, -apple-system, Arial, sans-serif" font-size="13" font-weight="500" fill="#1e293b"><tspan x="573.1" dy="0">Floating Toolbar</tspan><tspan x="573.1" dy="16.3">(Play / Pause / Stop / Speed)</tspan></text>
+<g filter="url(#ds)">
+<rect x="787.4666666666667" y="238" width="184" height="78" rx="8" ry="8" fill="#b2f2bb" stroke="#2f9e44" stroke-width="2" />
+</g>
+<text x="879.5" y="273.4" text-anchor="middle" dominant-baseline="middle" font-family="Inter, -apple-system, Arial, sans-serif" font-size="13" font-weight="500" fill="#1e293b"><tspan x="879.5" dy="0">Word &amp; Sentence</tspan><tspan x="879.5" dy="16.3">Highlighter</tspan></text>
+<g filter="url(#ds)">
+<rect x="871.5999999999999" y="772" width="164.8" height="78" rx="8" ry="8" fill="#b2f2bb" stroke="#2f9e44" stroke-width="2" />
+</g>
+<text x="954" y="807.4" text-anchor="middle" dominant-baseline="middle" font-family="Inter, -apple-system, Arial, sans-serif" font-size="13" font-weight="500" fill="#1e293b"><tspan x="954" dy="0">Text Chunking</tspan><tspan x="954" dy="16.3">Engine</tspan></text>
+<g filter="url(#ds)">
+<polygon points="802.4,422 928,422 908,482 782.4,482" fill="#dee2e6" stroke="#495057" stroke-width="2" />
+</g>
+<text x="855.2" y="456.6" text-anchor="middle" dominant-baseline="middle" font-family="Inter, -apple-system, Arial, sans-serif" font-size="13" font-weight="500" fill="#1e293b"><tspan x="855.2" dy="0">Webpage DOM</tspan></text>
+<g filter="url(#ds)">
+<polygon points="592.4,238 698.8,277 592.4,316 486,277" fill="#d0bfff" stroke="#7048e8" stroke-width="2" />
+</g>
+<text x="592.4" y="273.4" text-anchor="middle" dominant-baseline="middle" font-family="Inter, -apple-system, Arial, sans-serif" font-size="13" font-weight="500" fill="#1e293b"><tspan x="592.4" dy="0">Keyboard Shortcuts</tspan><tspan x="592.4" dy="16.3">(Alt+S / Alt+X)</tspan></text>
+</svg>

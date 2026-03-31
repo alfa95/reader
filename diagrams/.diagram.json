@@ -1,0 +1,451 @@
+{
+  "direction": "TD",
+  "nodes": [
+    {
+      "id": "4abbb983",
+      "label": "User",
+      "shape": "ellipse",
+      "color": "light-purple",
+      "x": 696,
+      "y": 78,
+      "width": 100,
+      "height": 60
+    },
+    {
+      "id": "271962f8",
+      "label": "Popup UI\n(popup.html / popup.js / popup.css)",
+      "shape": "rectangle",
+      "color": "light-blue",
+      "x": 60,
+      "y": 238,
+      "width": 376,
+      "height": 78,
+      "frameId": "9006a574"
+    },
+    {
+      "id": "7635e64b",
+      "label": "Background Service Worker\n(background.js)",
+      "shape": "rectangle",
+      "color": "light-orange",
+      "x": 452.4,
+      "y": 416,
+      "width": 280,
+      "height": 78,
+      "frameId": "9006a574"
+    },
+    {
+      "id": "84790466",
+      "label": "Content Script\n(content.js / content.css)",
+      "shape": "rectangle",
+      "color": "light-green",
+      "x": 447.6,
+      "y": 594,
+      "width": 289.6,
+      "height": 78,
+      "frameId": "c1b64342"
+    },
+    {
+      "id": "36c41110",
+      "label": "Chrome Storage API\n(chrome.storage.sync)",
+      "shape": "cylinder",
+      "color": "light-yellow",
+      "x": 127.20000000000005,
+      "y": 416,
+      "width": 241.6,
+      "height": 78,
+      "frameId": "9006a574"
+    },
+    {
+      "id": "836fe63c",
+      "label": "Web Speech API\n(SpeechSynthesis)",
+      "shape": "hexagon",
+      "color": "light-red",
+      "x": 846,
+      "y": 60,
+      "width": 203.2,
+      "height": 78,
+      "frameId": "9073ac29"
+    },
+    {
+      "id": "9362ce8d",
+      "label": "Floating Toolbar\n(Play / Pause / Stop / Speed)",
+      "shape": "rectangle",
+      "color": "light-blue",
+      "x": 413.8666666666667,
+      "y": 772,
+      "width": 318.4,
+      "height": 78,
+      "frameId": "c1b64342"
+    },
+    {
+      "id": "b7280e4c",
+      "label": "Word & Sentence\nHighlighter",
+      "shape": "rectangle",
+      "color": "light-green",
+      "x": 787.4666666666667,
+      "y": 238,
+      "width": 184,
+      "height": 78,
+      "frameId": "c1b64342"
+    },
+    {
+      "id": "7769e189",
+      "label": "Text Chunking\nEngine",
+      "shape": "rectangle",
+      "color": "light-green",
+      "x": 871.5999999999999,
+      "y": 772,
+      "width": 164.8,
+      "height": 78,
+      "frameId": "c1b64342"
+    },
+    {
+      "id": "d6dec429",
+      "label": "Webpage DOM",
+      "shape": "parallelogram",
+      "color": "gray",
+      "x": 782.4,
+      "y": 422,
+      "width": 145.6,
+      "height": 60,
+      "frameId": "9073ac29"
+    },
+    {
+      "id": "55fed839",
+      "label": "Keyboard Shortcuts\n(Alt+S / Alt+X)",
+      "shape": "diamond",
+      "color": "light-purple",
+      "x": 486,
+      "y": 238,
+      "width": 212.79999999999998,
+      "height": 78
+    }
+  ],
+  "edges": [
+    {
+      "id": "289eaf57",
+      "from": "4abbb983",
+      "to": "271962f8",
+      "label": "opens popup",
+      "style": "solid",
+      "sourcePoint": {
+        "x": 721,
+        "y": 138
+      },
+      "targetPoint": {
+        "x": 248,
+        "y": 238
+      },
+      "bendPoints": [
+        {
+          "x": 721,
+          "y": 178
+        },
+        {
+          "x": 248,
+          "y": 178
+        }
+      ]
+    },
+    {
+      "id": "ecfc104a",
+      "from": "4abbb983",
+      "to": "d6dec429",
+      "label": "selects text",
+      "style": "solid",
+      "sourcePoint": {
+        "x": 771,
+        "y": 138
+      },
+      "targetPoint": {
+        "x": 830.9333333333333,
+        "y": 422
+      },
+      "bendPoints": [
+        {
+          "x": 771,
+          "y": 356
+        },
+        {
+          "x": 830.9333333333333,
+          "y": 356
+        }
+      ]
+    },
+    {
+      "id": "bab8f491",
+      "from": "4abbb983",
+      "to": "55fed839",
+      "label": "presses shortcut",
+      "style": "solid",
+      "sourcePoint": {
+        "x": 746,
+        "y": 138
+      },
+      "targetPoint": {
+        "x": 592.4,
+        "y": 238
+      },
+      "bendPoints": [
+        {
+          "x": 746,
+          "y": 188
+        },
+        {
+          "x": 592.4,
+          "y": 188
+        }
+      ]
+    },
+    {
+      "id": "0687bcb3",
+      "from": "271962f8",
+      "to": "36c41110",
+      "label": "saves settings",
+      "style": "solid",
+      "sourcePoint": {
+        "x": 248,
+        "y": 316
+      },
+      "targetPoint": {
+        "x": 248.00000000000006,
+        "y": 416
+      },
+      "bendPoints": []
+    },
+    {
+      "id": "9994b252",
+      "from": "36c41110",
+      "to": "84790466",
+      "label": "syncs settings",
+      "style": "dashed",
+      "sourcePoint": {
+        "x": 248.00000000000006,
+        "y": 494
+      },
+      "targetPoint": {
+        "x": 520,
+        "y": 594
+      },
+      "bendPoints": [
+        {
+          "x": 248,
+          "y": 534
+        },
+        {
+          "x": 520,
+          "y": 534
+        }
+      ]
+    },
+    {
+      "id": "069a732f",
+      "from": "55fed839",
+      "to": "7635e64b",
+      "label": "chrome.commands",
+      "style": "solid",
+      "sourcePoint": {
+        "x": 592.4,
+        "y": 316
+      },
+      "targetPoint": {
+        "x": 592.4,
+        "y": 416
+      },
+      "bendPoints": []
+    },
+    {
+      "id": "22b25b88",
+      "from": "7635e64b",
+      "to": "84790466",
+      "label": "sendMessage",
+      "style": "solid",
+      "sourcePoint": {
+        "x": 592.4,
+        "y": 494
+      },
+      "targetPoint": {
+        "x": 592.4000000000001,
+        "y": 594
+      },
+      "bendPoints": []
+    },
+    {
+      "id": "679ac83f",
+      "from": "84790466",
+      "to": "9362ce8d",
+      "label": "creates",
+      "style": "solid",
+      "sourcePoint": {
+        "x": 520,
+        "y": 672
+      },
+      "targetPoint": {
+        "x": 520,
+        "y": 772
+      },
+      "bendPoints": []
+    },
+    {
+      "id": "bfc90085",
+      "from": "84790466",
+      "to": "7769e189",
+      "label": "splits text",
+      "style": "solid",
+      "sourcePoint": {
+        "x": 664.8000000000001,
+        "y": 672
+      },
+      "targetPoint": {
+        "x": 926.5333333333333,
+        "y": 772
+      },
+      "bendPoints": [
+        {
+          "x": 664.8000000000001,
+          "y": 712
+        },
+        {
+          "x": 926.5333333333333,
+          "y": 712
+        }
+      ]
+    },
+    {
+      "id": "a5e48038",
+      "from": "7769e189",
+      "to": "836fe63c",
+      "label": "utterances",
+      "style": "solid",
+      "sourcePoint": {
+        "x": 981.4666666666666,
+        "y": 772
+      },
+      "targetPoint": {
+        "x": 981.4666666666667,
+        "y": 138
+      },
+      "bendPoints": []
+    },
+    {
+      "id": "e4d74867",
+      "from": "836fe63c",
+      "to": "b7280e4c",
+      "label": "onboundary events",
+      "style": "solid",
+      "sourcePoint": {
+        "x": 913.7333333333333,
+        "y": 138
+      },
+      "targetPoint": {
+        "x": 879.4666666666667,
+        "y": 238
+      },
+      "bendPoints": [
+        {
+          "x": 913.7333333333333,
+          "y": 178
+        },
+        {
+          "x": 879.4666666666667,
+          "y": 178
+        }
+      ]
+    },
+    {
+      "id": "b70a5da2",
+      "from": "b7280e4c",
+      "to": "d6dec429",
+      "label": "overlays highlights",
+      "style": "solid",
+      "sourcePoint": {
+        "x": 879.4666666666667,
+        "y": 316
+      },
+      "targetPoint": {
+        "x": 879.4666666666667,
+        "y": 422
+      },
+      "bendPoints": []
+    },
+    {
+      "id": "24db5de8",
+      "from": "9362ce8d",
+      "to": "84790466",
+      "label": "user controls",
+      "style": "solid",
+      "sourcePoint": {
+        "x": 626.1333333333333,
+        "y": 772
+      },
+      "targetPoint": {
+        "x": 592.4000000000001,
+        "y": 672
+      },
+      "bendPoints": [
+        {
+          "x": 626.1333333333333,
+          "y": 712
+        },
+        {
+          "x": 592.4000000000001,
+          "y": 712
+        }
+      ]
+    },
+    {
+      "id": "d8b81ca1",
+      "from": "d6dec429",
+      "to": "84790466",
+      "label": "mouseup / selection",
+      "style": "dashed",
+      "sourcePoint": {
+        "x": 855.1999999999999,
+        "y": 482
+      },
+      "targetPoint": {
+        "x": 664.8000000000001,
+        "y": 594
+      },
+      "bendPoints": [
+        {
+          "x": 855.1999999999999,
+          "y": 534
+        },
+        {
+          "x": 664.8000000000001,
+          "y": 534
+        }
+      ]
+    }
+  ],
+  "frames": [
+    {
+      "id": "9006a574",
+      "label": "Extension Layer",
+      "nodeIds": [
+        "271962f8",
+        "7635e64b",
+        "36c41110"
+      ]
+    },
+    {
+      "id": "c1b64342",
+      "label": "Content Layer (Injected into Page)",
+      "nodeIds": [
+        "84790466",
+        "9362ce8d",
+        "b7280e4c",
+        "7769e189"
+      ]
+    },
+    {
+      "id": "9073ac29",
+      "label": "Browser APIs",
+      "nodeIds": [
+        "836fe63c",
+        "d6dec429"
+      ]
+    }
+  ]
+}
